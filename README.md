@@ -1,4 +1,4 @@
-# 🚗 Distributed Ride-Sharing Backend (C++ Microservices) – Under Development
+# 🚗 Distributed Ride-Sharing Backend (C++ Microservices)  
 
 A **modular C++ backend system** for ride-sharing applications. This project simulates a microservices environment to manage users, rides, and locations, using secure, scalable, and modern design patterns.
 
